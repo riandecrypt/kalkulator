@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+    <!-- Font Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons (Untuk ikon tema & delete) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="calculator">
+            <!-- Header: Theme Toggle -->
+            <div class="calc-header">
+                <span class="app-name">Calculator</span>
+                <div class="theme-toggle" id="themeToggle">
+                    <i class="ph-fill ph-sun" id="themeIcon"></i>
+                </div>
+            </div>
+
+            <!-- Display Screen -->
+            <div class="display-screen">
+                <div class="previous-operand" id="previousOperand"></div>
+                <div class="current-operand" id="currentOperand">0</div>
+            </div>
+
+            <!-- Keypad -->
+            <div class="keypad">
+                <button class="btn action-btn" onclick="calculator.clear()">AC</button>
+                <button class="btn action-btn" onclick="calculator.delete()"><i class="ph ph-backspace"></i></button>
+                <button class="btn operator-btn" onclick="calculator.chooseOperation('%')">%</button>
+                <button class="btn operator-btn" onclick="calculator.chooseOperation('÷')">÷</button>
+
+                <button class="btn number-btn" onclick="calculator.appendNumber('7')">7</button>
+                <button class="btn number-btn" onclick="calculator.appendNumber('8')">8</button>
+                <button class="btn number-btn" onclick="calculator.appendNumber('9')">9</button>
+                <button class="btn operator-btn" onclick="calculator.chooseOperation('×')">×</button>
+
+                <button class="btn number-btn" onclick="calculator.appendNumber('4')">4</button>
+                <button class="btn number-btn" onclick="calculator.appendNumber('5')">5</button>
+                <button class="btn number-btn" onclick="calculator.appendNumber('6')">6</button>
+                <button class="btn operator-btn" onclick="calculator.chooseOperation('-')">−</button>
+
+                <button class="btn number-btn" onclick="calculator.appendNumber('1')">1</button>
+                <button class="btn number-btn" onclick="calculator.appendNumber('2')">2</button>
+                <button class="btn number-btn" onclick="calculator.appendNumber('3')">3</button>
+                <button class="btn operator-btn" onclick="calculator.chooseOperation('+')">+</button>
+
+                <button class="btn number-btn zero-btn" onclick="calculator.appendNumber('0')">0</button>
+                <button class="btn number-btn" onclick="calculator.appendNumber('.')">.</button>
+                <button class="btn equal-btn" onclick="calculator.compute()">=</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
